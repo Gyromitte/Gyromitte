@@ -8,4 +8,4 @@ Currently employed as iOS developer, interested in game systems and low-level pr
 - 📫 How to reach me: gyromitte@gmail.com 
 - 👾 Fun fact: My first touch with programming was smile BASIC on 3DS
 
-![Movement Demo](200.gif)
+![Movement Demo](twitter-cat.gif)
